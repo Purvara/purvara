@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressum | PURVARA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #FFF8F0;
+            color: #000099;
+        }
+        h1, h2, .font-heading, .btn-heading {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+        .hexagon-badge {
+            clip-path: polygon(50% 0%, 93.3% 25%, 93.3% 75%, 50% 100%, 6.7% 75%, 6.7% 25%);
+        }
+    </style>
+</head>
+<body class="bg-[#FFF8F0] text-[#000099] antialiased selection:bg-[#000099] selection:text-[#FFF8F0]">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 w-full bg-[#FFF8F0]/95 backdrop-blur-md border-b border-[#000099]/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-11 hexagon-badge bg-[#000099] text-[#FFF8F0] flex items-center justify-center font-heading text-sm shrink-0">
+                        P
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading text-xl tracking-[0.2em] text-[#000099] leading-tight">
+                            PURVARA
+                        </span>
+                        <span class="text-[11px] font-normal tracking-wider text-[#000099]/70 hidden sm:block">
+                            Erkennen. Erwachen. Erheben.
+                        </span>
+                    </div>
+                </a>
+
+                <a href="index.html" class="text-sm font-medium text-[#000099] hover:opacity-70 transition-opacity">
+                    ← Zurück zur Startseite
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hauptinhalt -->
+    <main class="relative overflow-hidden py-14 sm:py-20">
+        <!-- Dezente Sechsecke im Hintergrund -->
+        <svg class="absolute top-6 right-0 w-[260px] sm:w-[360px] h-auto text-[#000099] opacity-10 pointer-events-none" viewBox="0 0 360 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="1.2">
+                <polygon points="240,12 272,30 272,66 240,84 208,66 208,30"/>
+                <polygon points="304,12 336,30 336,66 304,84 272,66 272,30"/>
+                <polygon points="272,66 304,84 304,120 272,138 240,120 240,84"/>
+                <polygon points="240,120 272,138 272,174 240,192 208,174 208,138"/>
+            </g>
+        </svg>
+
+        <div class="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="inline-flex items-center gap-3 mb-4">
+                <span class="w-8 h-9 hexagon-badge bg-[#000099] text-[#FFF8F0] flex items-center justify-center font-heading text-xs">§</span>
+                <span class="text-xs uppercase tracking-[0.2em] text-[#000099]/70 font-medium">Anbieterkennzeichnung</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl text-[#000099] mb-8">
+                Impressum
+            </h1>
+
+            <div class="space-y-8 text-sm sm:text-base text-[#000099]/85 leading-relaxed bg-white p-6 sm:p-10 rounded-xl border border-[#000099]/15 shadow-sm">
+                <div>
+                    <h2 class="text-lg sm:text-xl text-[#000099] mb-2">Angaben gemäß § 5 DDG</h2>
+                    <p>
+                        Annika Pflug<br>
+                        PURVARA<br>
+                        Speyerer Straße 17<br>
+                        76448 Durmersheim<br>
+                        Deutschland
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="text-lg sm:text-xl text-[#000099] mb-2">Kontaktmöglichkeiten</h2>
+                    <p class="mb-4">
+                        <strong>E-Mail:</strong> <a href="mailto:info@purvara.de" class="underline font-medium text-[#000099]">info@purvara.de</a><br>
+                        <strong>Direkte elektronische Kontaktaufnahme:</strong> Über das nachfolgende Kontaktformular.
+                    </p>
+
+                    <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4 bg-[#FFF8F0] p-5 sm:p-6 rounded-lg border border-[#000099]/15">
+                        <input type="hidden" name="access_key" value="6161fec0-dcb4-4c8b-80cf-9bdfeccfd2d0">
+                        <input type="hidden" name="subject" value="Kontakt über Impressum (PURVARA)">
+
+                        <div>
+                            <label for="purvara-imp-name" class="block text-xs sm:text-sm font-medium text-[#000099] mb-1">Dein Name *</label>
+                            <input type="text" id="purvara-imp-name" name="name" required placeholder="Dein Vor- und Nachname"
+                                class="w-full px-4 py-2.5 rounded border border-[#000099]/25 bg-white focus:border-[#000099] outline-none text-[#000099]">
+                        </div>
+
+                        <div>
+                            <label for="purvara-imp-email" class="block text-xs sm:text-sm font-medium text-[#000099] mb-1">Deine E-Mail-Adresse *</label>
+                            <input type="email" id="purvara-imp-email" name="email" required placeholder="name@beispiel.de"
+                                class="w-full px-4 py-2.5 rounded border border-[#000099]/25 bg-white focus:border-[#000099] outline-none text-[#000099]">
+                        </div>
+
+                        <div>
+                            <label for="purvara-imp-message" class="block text-xs sm:text-sm font-medium text-[#000099] mb-1">Deine Nachricht *</label>
+                            <textarea id="purvara-imp-message" name="message" rows="4" required placeholder="Worüber möchtest du schreiben?"
+                                class="w-full px-4 py-2.5 rounded border border-[#000099]/25 bg-white focus:border-[#000099] outline-none text-[#000099]"></textarea>
+                        </div>
+
+                        <div class="flex items-start gap-2.5">
+                            <input type="checkbox" id="purvara-imp-privacy" required class="mt-1 w-4 h-4 rounded border-[#000099]/30 text-[#000099]">
+                            <label for="purvara-imp-privacy" class="text-xs text-[#000099]/80 leading-relaxed">
+                                Ich habe die <a href="datenschutz.html" class="underline font-medium text-[#000099] hover:opacity-75">Datenschutzerklärung</a> zur Kenntnis genommen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. *
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-heading w-full sm:w-auto px-7 py-3 rounded bg-[#000099] hover:opacity-90 text-[#FFF8F0] text-sm transition-opacity cursor-pointer">
+                            Nachricht senden
+                        </button>
+                    </form>
+                </div>
+
+                <div>
+                    <h2 class="text-lg sm:text-xl text-[#000099] mb-2">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+                    <p>
+                        Annika Pflug<br>
+                        Speyerer Straße 17<br>
+                        76448 Durmersheim
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="text-lg sm:text-xl text-[#000099] mb-2">Verbraucherstreitbeilegung</h2>
+                    <p>
+                        Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="text-lg sm:text-xl text-[#000099] mb-2">Haftung für eigene Inhalte und externe Links</h2>
+                    <p class="mb-3">
+                        Als Diensteanbieter sind wir nach den allgemeinen Gesetzen für eigene Inhalte auf diesen Seiten verantwortlich. Eine Verpflichtung zur Überwachung übermittelter oder gespeicherter fremder Informationen oder zur Nachforschung nach Umständen, die auf eine rechtswidrige Tätigkeit hinweisen, besteht nicht. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben unberührt.
+                    </p>
+                    <p>
+                        Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Für diese fremden Inhalte übernehmen wir keine Gewähr; verantwortlich ist stets der jeweilige Anbieter oder Betreiber der verlinkten Seiten.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#000099] text-[#FFF8F0]/85 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-9 hexagon-badge bg-[#FFF8F0] text-[#000099] flex items-center justify-center font-heading text-xs">
+                    P
+                </div>
+                <span class="font-heading tracking-widest text-[#FFF8F0]">PURVARA – ANNIKA PFLUG</span>
+            </div>
+            <div class="flex gap-6">
+                <a href="index.html" class="hover:underline">Startseite</a>
+                <a href="impressum.html" class="underline font-medium">Impressum</a>
+                <a href="datenschutz.html" class="hover:underline">Datenschutz</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
