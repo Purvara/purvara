@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PURVARA | Queens Dinner &amp; Das haptische Journal</title>
-    <meta name="description" content="PURVARA – Queens Dinner in Ettlingen und das haptische 12-Wochen-Begleitjournal für Transformation in 3 Schritten: Erkennen. Erwachen. Erheben.">
+    <title>PURVARA | Events, Das Journal &amp; 12-Wochen-Programm</title>
+    <meta name="description" content="PURVARA – Events, das haptische 12-Wochen-Begleitjournal und das 12-Wochen-Programm. Erkennen. Erwachen. Erheben.">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -56,76 +56,40 @@
     <header class="sticky top-0 z-50 w-full bg-[#FFF8F0]/95 backdrop-blur-md border-b border-[#400099]/10">
         <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
             <div class="flex justify-between items-center h-20">
-                <!-- Marke -->
-                <a href="#" class="flex flex-col group">
-                    <span class="font-editorial text-2xl sm:text-[1.7rem] tracking-[0.24em] uppercase text-[#400099] leading-none">
-                        PURVARA
-                    </span>
-                    <span class="text-[10px] tracking-[0.22em] uppercase text-[#400099]/65 mt-1">
-                        Erkennen · Erwachen · Erheben
-                    </span>
+                <!-- Logo / Marke -->
+                <a href="#" class="flex items-center gap-3 group shrink-0">
+                    <img
+                        src="purvara-logo.png"
+                        onerror="this.style.display='none';"
+                        alt="PURVARA Logo"
+                        class="h-10 w-auto object-contain"
+                    >
+                    <div class="flex flex-col">
+                        <span class="font-editorial text-xl sm:text-2xl tracking-[0.22em] uppercase text-[#400099] leading-none">
+                            PURVARA
+                        </span>
+                        <span class="text-[10px] tracking-[0.2em] uppercase text-[#400099]/65 mt-1 hidden sm:block">
+                            Erkennen · Erwachen · Erheben
+                        </span>
+                    </div>
                 </a>
 
-                <!-- Desktop Menü -->
-                <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.18em] font-medium">
-                    <a href="#queens-dinner" class="text-[#400099] font-semibold hover:opacity-70 transition-opacity">Queens Dinner</a>
-                    <a href="#journal" class="text-[#400099]/80 hover:text-[#400099] transition-colors">Das Journal</a>
-                    <a href="#begleitung" class="text-[#400099]/80 hover:text-[#400099] transition-colors">12-Wochen-Programm</a>
+                <!-- Desktop Reiter -->
+                <nav class="hidden xl:flex items-center gap-7 text-xs uppercase tracking-[0.16em] font-medium">
+                    <a href="#events" class="text-[#400099] font-semibold hover:opacity-70 transition-opacity">Events</a>
+                    <a href="#journal" class="text-[#400099]/80 hover:text-[#400099] transition-colors">Journal</a>
+                    <a href="#programm" class="text-[#400099]/80 hover:text-[#400099] transition-colors">12-Wochen-Programm</a>
                     <a href="#kontakt" class="text-[#400099]/80 hover:text-[#400099] transition-colors">Kontakt</a>
-                    <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
-                       class="px-5 py-2.5 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors">
-                        Dinner sichern
+                    <a href="#ueber-mich" class="text-[#400099]/80 hover:text-[#400099] transition-colors">Über mich</a>
+                    <a href="#events"
+                       class="px-5 py-2.5 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors font-semibold shadow-sm">
+                        Tickets sichern
                     </a>
                 </nav>
 
                 <!-- Mobile Button -->
-                <button id="mobile-toggle" aria-label="Menü öffnen" class="md:hidden p-2 rounded-lg text-[#400099] hover:bg-[#400099]/5">
+                <button id="mobile-toggle" aria-label="Menü öffnen" class="xl:hidden p-2 rounded-lg text-[#400099] hover:bg-[#400099]/5">
                     <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 7h16M4 12h16M4 17h16"></path>
                     </svg>
-                    <svg id="icon-close" class="hidden w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M6 18L18 6M6 6l12 12"></path>
-                    </svg>
-                </button>
-            </div>
-        </div>
-
-        <!-- Mobile Menü -->
-        <div id="mobile-menu" class="hidden md:hidden bg-[#FFF8F0] border-b border-[#400099]/10 px-6 py-6 space-y-4 text-center">
-            <a href="#queens-dinner" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 font-semibold text-[#400099]">Queens Dinner</a>
-            <a href="#journal" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">Das Journal</a>
-            <a href="#begleitung" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">12-Wochen-Programm</a>
-            <a href="#kontakt" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">Kontakt</a>
-            <div class="pt-2">
-                <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
-                   class="mobile-item inline-block w-full py-3 px-6 rounded-full bg-[#400099] text-[#FFF8F0] text-xs uppercase tracking-[0.18em]">
-                    Queens Dinner sichern
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <!-- ======================== HERO: KOMMENDES EVENT (QUEENS DINNER) ======================== -->
-        <section class="relative overflow-hidden bg-[#400099] text-[#FFF8F0] pt-14 pb-20 lg:pt-20 lg:pb-28">
-            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-                    <!-- Linke Spalte: Sofortiger Event-Fokus -->
-                    <div class="lg:col-span-7 text-center lg:text-left">
-                        <div class="inline-flex items-center gap-3 mb-6">
-                            <span class="hidden sm:inline-block w-10 h-px bg-[#FFF8F0]/50"></span>
-                            <span class="text-[11px] uppercase tracking-[0.25em] text-[#FFF8F0]/85">
-                                Kommendes Event · Ettlingen
-                            </span>
-                        </div>
-
-                        <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[4.1rem] font-semibold uppercase tracking-[0.06em] leading-[1.06] text-[#FFF8F0] mb-6">
-                            Queens Dinner in Ettlingen
-                        </h1>
-
-                        <p class="text-base sm:text-lg text-[#FFF8F0]/85 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light mb-8">
-                            Ein exklusiver Abend in besonderem Rahmen: kulinarischer Genuss, ehrliche Begegnungen und Raum für Tiefe. Sichere dir jetzt deinen Platz für das kommende Queens Dinner.
-                        </p>
-
-                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                            <a href="
+                    <svg id="icon-close" class="hidden w-6 h
