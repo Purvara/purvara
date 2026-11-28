@@ -4,12 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PURVARA | Purvara Neujahrsbrunch, Das Journal &amp; 12-Wochen-Programm</title>
-    <meta name="description" content="PURVARA Neujahrsbrunch am 03. Jan. 2027 in Rheinstetten-Forchheim, das haptische 12-Wochen-Begleitjournal und das 12-Wochen-Programm. Erkennen. Erwachen. Erheben.">
+    <meta name="description" content="PURVARA – Neujahrsbrunch am 03. Jan. 2027 in Rheinstetten-Forchheim, das haptische 12-Wochen-Begleitjournal und das 12-Wochen-Programm.">
 
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Cormorant Garamond & Work Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -21,14 +19,6 @@
                     fontFamily: {
                         sans: ['Work Sans', 'sans-serif'],
                         serif: ['Cormorant Garamond', 'serif'],
-                    },
-                    colors: {
-                        purvara: {
-                            DEFAULT: '#400099',
-                            dark: '#2c006b',
-                            cream: '#FFF8F0',
-                            sand: '#F5ECE1',
-                        }
                     }
                 }
             }
@@ -44,68 +34,62 @@
         .font-editorial {
             font-family: 'Cormorant Garamond', serif;
         }
-        .hairline-rule {
-            height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(64, 0, 153, 0.22), transparent);
-        }
     </style>
 </head>
 <body class="bg-[#FFF8F0] text-[#400099] antialiased selection:bg-[#400099] selection:text-[#FFF8F0]">
 
-    <!-- ======================== NAVIGATION ======================== -->
-    <header class="sticky top-0 z-50 w-full bg-[#FFF8F0]/95 backdrop-blur-md border-b border-[#400099]/10">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-            <div class="flex justify-between items-center h-20">
-                <!-- Logo / Marke -->
-                <a href="#" class="flex items-center gap-3 group shrink-0">
+    <!-- ======================== HEADER MIT ALLEN REITER ======================== -->
+    <header class="sticky top-0 z-50 w-full bg-[#FFF8F0]/95 backdrop-blur-md border-b border-[#400099]/15">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex justify-between items-center h-20 gap-4">
+                <!-- Marke / Logo -->
+                <a href="#" class="flex items-center gap-2.5 shrink-0">
                     <img
                         src="purvara-logo.png"
                         onerror="this.style.display='none';"
                         alt="PURVARA Logo"
-                        class="h-10 w-auto object-contain"
+                        class="h-8 w-auto object-contain"
                     >
-                    <div class="flex flex-col">
-                        <span class="font-editorial text-xl sm:text-2xl tracking-[0.22em] uppercase text-[#400099] leading-none">
-                            PURVARA
-                        </span>
-                        <span class="text-[10px] tracking-[0.2em] uppercase text-[#400099]/65 mt-1 hidden sm:block">
-                            Erkennen · Erwachen · Erheben
-                        </span>
-                    </div>
+                    <span class="font-editorial text-xl sm:text-2xl tracking-[0.22em] uppercase text-[#400099]">
+                        PURVARA
+                    </span>
                 </a>
 
-                <!-- Desktop Reiter -->
-                <nav class="hidden xl:flex items-center gap-7 text-xs uppercase tracking-[0.16em] font-medium">
+                <!-- Reiter (sichtbar ab lg) -->
+                <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-[11px] xl:text-xs uppercase tracking-[0.14em] font-medium whitespace-nowrap">
                     <a href="#events" class="text-[#400099] font-semibold hover:opacity-70 transition-opacity">Events</a>
                     <a href="#journal" class="text-[#400099]/80 hover:text-[#400099] transition-colors">Journal</a>
                     <a href="#programm" class="text-[#400099]/80 hover:text-[#400099] transition-colors">12-Wochen-Programm</a>
                     <a href="#kontakt" class="text-[#400099]/80 hover:text-[#400099] transition-colors">Kontakt</a>
                     <a href="#ueber-mich" class="text-[#400099]/80 hover:text-[#400099] transition-colors">Über mich</a>
-                    <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
-                       class="px-5 py-2.5 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors font-semibold shadow-sm">
-                        Tickets sichern
-                    </a>
                 </nav>
 
-                <!-- Mobile Button -->
-                <button id="mobile-toggle" aria-label="Menü öffnen" class="xl:hidden p-2 rounded-lg text-[#400099] hover:bg-[#400099]/5">
-                    <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 7h16M4 12h16M4 17h16"></path>
-                    </svg>
-                    <svg id="icon-close" class="hidden w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M6 18L18 6M6 6l12 12"></path>
-                    </svg>
-                </button>
+                <!-- Rechts: Tickets sichern + Mobile-Button -->
+                <div class="flex items-center gap-3 shrink-0">
+                    <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
+                       class="hidden sm:inline-block px-5 py-2.5 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-[11px] uppercase tracking-[0.16em] font-semibold whitespace-nowrap">
+                        Tickets sichern
+                    </a>
+
+                    <button id="mobile-toggle" aria-label="Menü öffnen" class="lg:hidden p-2 rounded-lg text-[#400099] hover:bg-[#400099]/5">
+                        <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 7h16M4 12h16M4 17h16"></path>
+                        </svg>
+                        <svg id="icon-close" class="hidden w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
             </div>
         </div>
 
         <!-- Mobile Menü -->
-        <div id="mobile-menu" class="hidden xl:hidden bg-[#FFF8F0] border-b border-[#400099]/10 px-6 py-6 space-y-3.5 text-center">
-            <a href="#events" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 font-semibold text-[#400099]">Events</a>
-            <a href="#journal" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">Journal</a>
-            <a href="#programm" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">12-Wochen-Programm</a>
-            <a href="#kontakt" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">Kontakt</a>
-            <a href="#ueber-mich" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">Über mich</a>
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#FFF8F0] border-b border-[#400099]/15 px-6 py-6 space-y-3 text-center">
+            <a href="#events" class="mobile-item block text-xs uppercase tracking-[0.18em] py-1.5 font-semibold text-[#400099]">Events</a>
+            <a href="#journal" class="mobile-item block text-xs uppercase tracking-[0.18em] py-1.5 text-[#400099]">Journal</a>
+            <a href="#programm" class="mobile-item block text-xs uppercase tracking-[0.18em] py-1.5 text-[#400099]">12-Wochen-Programm</a>
+            <a href="#kontakt" class="mobile-item block text-xs uppercase tracking-[0.18em] py-1.5 text-[#400099]">Kontakt</a>
+            <a href="#ueber-mich" class="mobile-item block text-xs uppercase tracking-[0.18em] py-1.5 text-[#400099]">Über mich</a>
             <div class="pt-2">
                 <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
                    class="mobile-item inline-block w-full py-3 px-6 rounded-full bg-[#400099] text-[#FFF8F0] text-xs uppercase tracking-[0.18em] font-semibold">
@@ -116,47 +100,39 @@
     </header>
 
     <main>
-        <!-- ======================== HERO MIT purvara-main.jpg ======================== -->
-        <section class="relative overflow-hidden bg-[#400099] text-[#FFF8F0] pt-14 pb-20 lg:pt-20 lg:pb-28">
-            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-                    <!-- Linke Spalte -->
+        <!-- ======================== HERO ======================== -->
+        <section class="bg-[#400099] text-[#FFF8F0] py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     <div class="lg:col-span-7 text-center lg:text-left">
-                        <div class="inline-flex items-center gap-3 mb-6">
-                            <span class="hidden sm:inline-block w-10 h-px bg-[#FFF8F0]/50"></span>
-                            <span class="text-[11px] uppercase tracking-[0.25em] text-[#FFF8F0]/85">
-                                03. Jan. 2027 · 10:00 – 13:00 · Rheinstetten-Forchheim
-                            </span>
-                        </div>
-
-                        <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[4.1rem] font-semibold uppercase tracking-[0.06em] leading-[1.06] text-[#FFF8F0] mb-6">
+                        <p class="text-[11px] uppercase tracking-[0.25em] text-[#FFF8F0]/80 mb-4">
+                            03. Jan. 2027 · 10:00 – 13:00 · Tabakschuppen, Rheinstetten-Forchheim
+                        </p>
+                        <h1 class="font-editorial text-4xl sm:text-6xl uppercase tracking-[0.06em] leading-[1.06] text-[#FFF8F0] mb-6">
                             Purvara Neujahrsbrunch
                         </h1>
-
-                        <p class="text-base sm:text-lg text-[#FFF8F0]/85 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light mb-9">
-                            Bereit für deinen Start in 2027? Ich lade <strong class="font-medium text-[#FFF8F0]">8 Frauen</strong> zum Purvara Neujahrsbrunch in den <strong class="font-medium text-[#FFF8F0]">Tabakschuppen</strong> ein – für echten Austausch, neue Perspektiven und den Rückenwind zum Losgehen.
+                        <p class="text-base sm:text-lg text-[#FFF8F0]/85 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light mb-8">
+                            Ein geschützter Vormittag für maximal 8 Frauen: echter Austausch, neue Perspektiven und Rückenwind für deinen Start in 2027.
                         </p>
-
                         <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
-                               class="px-8 py-4 rounded-full bg-[#FFF8F0] text-[#400099] hover:bg-[#F5ECE1] transition-all text-xs uppercase tracking-[0.18em] font-semibold shadow-lg text-center">
+                               class="px-8 py-4 rounded-full bg-[#FFF8F0] text-[#400099] hover:bg-[#F5ECE1] transition-colors text-xs uppercase tracking-[0.18em] font-semibold text-center">
                                 Tickets für den Brunch sichern →
                             </a>
                             <a href="#events"
-                               class="px-8 py-4 rounded-full border border-[#FFF8F0]/45 text-[#FFF8F0] hover:bg-[#FFF8F0]/10 transition-all text-xs uppercase tracking-[0.18em] text-center">
-                                Alle Event-Details
+                               class="px-8 py-4 rounded-full border border-[#FFF8F0]/45 text-[#FFF8F0] hover:bg-[#FFF8F0]/10 transition-colors text-xs uppercase tracking-[0.18em] text-center">
+                                Event-Details
                             </a>
                         </div>
                     </div>
 
-                    <!-- Rechte Spalte: purvara-main.jpg -->
                     <div class="lg:col-span-5">
-                        <div class="rounded-2xl overflow-hidden bg-[#2c006b] border border-[#FFF8F0]/20 shadow-2xl">
+                        <div class="rounded-2xl overflow-hidden bg-[#2c006b] border border-[#FFF8F0]/20 shadow-xl">
                             <img
                                 src="purvara-main.jpg"
                                 onerror="this.onerror=null; this.src='https://placehold.co/700x860/2c006b/FFF8F0?text=purvara-main.jpg';"
                                 alt="Annika Pflug – PURVARA"
-                                class="w-full h-[440px] sm:h-[490px] object-cover object-top"
+                                class="w-full h-[420px] sm:h-[470px] object-cover object-top"
                             >
                         </div>
                     </div>
@@ -164,137 +140,110 @@
             </div>
         </section>
 
-        <!-- ======================== 1. EVENTS: PURVARA NEUJAHRSBRUNCH ======================== -->
-        <section id="events" class="py-20 lg:py-28 bg-[#FFF8F0]">
-            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-                <div class="mb-12">
-                    <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-3">
-                        Events · Ticketverkauf geöffnet
-                    </span>
+        <!-- ======================== 1. EVENTS (BRUNCH) ======================== -->
+        <section id="events" class="py-20 lg:py-24 bg-[#FFF8F0]">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl mb-12">
+                    <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-2">Events</span>
                     <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099]">
-                        Events — Purvara Neujahrsbrunch
+                        Purvara Neujahrsbrunch
                     </h2>
                 </div>
 
-                <div class="bg-white rounded-3xl border border-[#400099]/15 overflow-hidden shadow-sm">
-                    <div class="grid grid-cols-1 lg:grid-cols-12">
-                        <!-- Linke Bild- & Eckdaten-Spalte -->
-                        <div class="lg:col-span-5 bg-[#F5ECE1]/60 border-b lg:border-b-0 lg:border-r border-[#400099]/10 p-6 sm:p-8 flex flex-col justify-between">
-                            <div>
-                                <div class="rounded-2xl overflow-hidden bg-[#F5ECE1] mb-6 border border-[#400099]/10">
-                                    <img
-                                        src="purvara-dinner.jpg"
-                                        onerror="this.onerror=null; this.src='https://placehold.co/700x520/F5ECE1/400099?text=purvara-dinner.jpg';"
-                                        alt="Purvara Neujahrsbrunch im Tabakschuppen"
-                                        class="w-full h-60 object-cover"
-                                    >
+                <div class="bg-white rounded-3xl border border-[#400099]/15 p-6 sm:p-10 shadow-sm">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                        <!-- Bild + Eckdaten -->
+                        <div class="lg:col-span-4 space-y-5">
+                            <div class="rounded-2xl overflow-hidden bg-[#F5ECE1]">
+                                <img
+                                    src="purvara-dinner.jpg"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/600x420/F5ECE1/400099?text=purvara-dinner.jpg';"
+                                    alt="Purvara Neujahrsbrunch"
+                                    class="w-full h-56 object-cover"
+                                >
+                            </div>
+                            <div class="bg-[#FFF8F0] rounded-2xl p-5 border border-[#400099]/10 text-sm space-y-3">
+                                <div>
+                                    <span class="text-[10px] uppercase tracking-[0.2em] text-[#400099]/60 block">Wann</span>
+                                    <span class="font-medium">03. Jan. 2027, 10:00 – 13:00</span>
                                 </div>
-
-                                <div class="space-y-4 text-sm text-[#400099]">
-                                    <div>
-                                        <span class="text-[10px] uppercase tracking-[0.2em] text-[#400099]/60 block">Datum &amp; Uhrzeit</span>
-                                        <p class="font-medium mt-0.5">03. Jan. 2027, 10:00 – 13:00</p>
-                                    </div>
-                                    <div>
-                                        <span class="text-[10px] uppercase tracking-[0.2em] text-[#400099]/60 block">Location</span>
-                                        <p class="font-medium mt-0.5">
-                                            Tabakschuppen<br>
-                                            Kraichgaustraße 12<br>
-                                            76287 Rheinstetten-Forchheim
-                                        </p>
-                                    </div>
+                                <div>
+                                    <span class="text-[10px] uppercase tracking-[0.2em] text-[#400099]/60 block">Wo</span>
+                                    <span class="font-medium block">Tabakschuppen</span>
+                                    <span class="text-[#400099]/80 font-light">Kraichgaustraße 12, 76287 Rheinstetten-Forchheim</span>
+                                </div>
+                                <div>
+                                    <span class="text-[10px] uppercase tracking-[0.2em] text-[#400099]/60 block">Runde</span>
+                                    <span class="font-medium">Maximal 8 Frauen</span>
                                 </div>
                             </div>
-
-                            <div class="mt-8 pt-6 border-t border-[#400099]/15">
-                                <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
-                                   class="block w-full text-center py-4 px-6 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-semibold shadow-sm">
-                                    Tickets für den Brunch sichern →
-                                </a>
-                            </div>
+                            <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
+                               class="block w-full text-center py-4 px-6 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-semibold">
+                                Tickets für den Brunch sichern →
+                            </a>
                         </div>
 
-                        <!-- Rechte ausführliche Veranstaltungsbeschreibung -->
-                        <div class="lg:col-span-7 p-7 sm:p-10 lg:p-12 space-y-6 text-sm sm:text-base text-[#400099]/85 leading-relaxed">
+                        <!-- Strukturierte Inhalte -->
+                        <div class="lg:col-span-8 space-y-6 text-sm sm:text-base text-[#400099]/85 leading-relaxed">
                             <div>
-                                <span class="text-[11px] uppercase tracking-[0.22em] text-[#400099]/60 block mb-2">Über die Veranstaltung</span>
-                                <h3 class="font-editorial text-2xl sm:text-4xl uppercase tracking-[0.05em] text-[#400099] mb-4">
+                                <h3 class="font-editorial text-2xl sm:text-3xl uppercase tracking-[0.05em] text-[#400099] mb-3">
                                     Bereit für deinen Start in 2027? ✨🥂
                                 </h3>
-                                <p class="font-light mb-4">
-                                    Wie oft nehmen wir uns vor, im neuen Jahr Dinge anders zu machen – und dann holt uns der Alltag doch wieder ein?
+                                <p class="font-light mb-3">
+                                    Wie oft nehmen wir uns vor, im neuen Jahr Dinge anders zu machen – und dann holt uns der Alltag doch wieder ein? Am Sonntag, den 3. Januar (10–13 Uhr) starten wir gemeinsam los. Ich lade 8 Frauen zum Purvara Neujahrsbrunch ein.
                                 </p>
-                                <p class="font-light mb-4">
-                                    Am Sonntag, den 3. Januar (10–13 Uhr) starten wir gemeinsam los.<br>
-                                    Ich lade <strong class="font-medium text-[#400099]">8 Frauen</strong> zum Purvara Neujahrsbrunch ein.
+                                <p class="font-light mb-3">
+                                    Kein oberflächlicher Smalltalk · echter Austausch · neue Perspektiven · genau der Rückenwind, den du zum Losgehen brauchst.
                                 </p>
-                                <ul class="space-y-1.5 text-sm text-[#400099] mb-4">
-                                    <li>• Kein oberflächlicher Smalltalk</li>
-                                    <li>• echter Austausch</li>
-                                    <li>• neue Perspektiven</li>
-                                    <li>• genau der Rückenwind, den du zum Losgehen brauchst</li>
-                                </ul>
                                 <p class="font-light">
                                     Der Ticketverkauf ist geöffnet – kleiner Kreis, ausgewählte Frauen. Ein Brunch, bei dem du abschalten darfst – ohne Rollen, ohne Leistungsdruck, ohne Erwartungen.
                                 </p>
                             </div>
 
-                            <div class="bg-[#FFF8F0] rounded-2xl p-6 border border-[#400099]/15">
-                                <h4 class="font-editorial text-xl uppercase tracking-[0.08em] text-[#400099] mb-3">
-                                    Das ist in deinem Ticket drin:
-                                </h4>
-                                <ul class="space-y-2 text-sm text-[#400099]/90">
-                                    <li>🥂 Ein Glas Crémant zum Anstoßen auf dein Jahr 2027</li>
-                                    <li>💧 Wasserflatrate für den ganzen Vormittag</li>
-                                    <li>🃏 Unsere Purvara Impulskarten für tiefgehende, inspirierende Gespräche und zum Nachklingen</li>
-                                    <li>✨ Eine kleine, geschützte Runde von maximal 8 Frauen &amp; meine Begleitung durch den Vormittag</li>
-                                </ul>
-                                <p class="text-xs text-[#400099]/75 mt-3 font-light">
-                                    (Dein Frühstück &amp; weitere Getränke bestellst und zahlst du vor Ort ganz flexibel nach deinem Geschmack.)
-                                </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2">
+                                <div class="bg-[#FFF8F0] rounded-2xl p-5 border border-[#400099]/10">
+                                    <h4 class="font-editorial text-lg uppercase tracking-[0.1em] text-[#400099] mb-2.5">
+                                        In deinem Ticket enthalten
+                                    </h4>
+                                    <ul class="space-y-2 text-xs sm:text-sm font-light">
+                                        <li>🥂 Ein Glas Crémant zum Anstoßen auf dein Jahr 2027</li>
+                                        <li>💧 Wasserflatrate für den ganzen Vormittag</li>
+                                        <li>🃏 Purvara Impulskarten für tiefgehende Gespräche &amp; zum Nachklingen</li>
+                                        <li>✨ Geschützte Runde (max. 8 Frauen) &amp; persönliche Begleitung</li>
+                                    </ul>
+                                    <p class="text-xs text-[#400099]/70 mt-3">
+                                        Frühstück &amp; weitere Getränke bestellst und zahlst du vor Ort à la carte.
+                                    </p>
+                                </div>
+
+                                <div class="bg-[#FFF8F0] rounded-2xl p-5 border border-[#400099]/10">
+                                    <h4 class="font-editorial text-lg uppercase tracking-[0.1em] text-[#400099] mb-2.5">
+                                        Wichtige Hinweise
+                                    </h4>
+                                    <ul class="space-y-1.5 text-xs font-light">
+                                        <li>• Plätze bewusst limitiert auf maximal 8 Frauen</li>
+                                        <li>• Frühstück &amp; Getränke zahlt jede selbst à la carte</li>
+                                        <li>• Dresscode: Keiner – zieh an, was du gern öfter trägst</li>
+                                        <li>• Mit Anmeldung erklärst du dich mit Newsletter &amp; weiteren E-Mails einverstanden</li>
+                                        <li>• Foto-/Videoaufnahmen zu Marketingzwecken; Teilen erlaubt &amp; gewünscht</li>
+                                        <li>• Verbindliche Buchung; keine Stornierung oder Rückerstattung möglich</li>
+                                    </ul>
+                                </div>
                             </div>
 
-                            <div class="space-y-2 text-sm text-[#400099]/85 font-light">
-                                <p class="font-normal text-[#400099]">
-                                    Du möchtest 2027 nicht alleine losgehen? Dann sichere dir jetzt einen der 8 Plätze.
-                                </p>
-                                <p>
-                                    Tipp: Schnapp dir direkt deine beste Freundin und macht euch selbst ein Geschenk zum Jahresstart! 💛 Auch ein ideales Weihnachtsgeschenk!
-                                </p>
-                            </div>
-
-                            <div class="pt-5 border-t border-[#400099]/15">
-                                <h4 class="font-editorial text-lg uppercase tracking-[0.1em] text-[#400099] mb-3">
-                                    Wichtige Hinweise
-                                </h4>
-                                <ul class="space-y-1.5 text-xs sm:text-sm text-[#400099]/80 font-light">
-                                    <li>• <strong class="font-medium text-[#400099]">Plätze:</strong> bewusst limitiert auf maximal 8 Frauen</li>
-                                    <li>• Frühstück &amp; Getränke zahlt jede selbst à la carte.</li>
-                                    <li>• <strong class="font-medium text-[#400099]">Dresscode:</strong> Keiner. Aber wenn du magst, zieh dir das an, was du gern öfter tragen würdest, aber viel zu selten tust.</li>
-                                    <li>• Mit der Anmeldung zum Event erklärst du dich mit dem Erhalt unseres Newsletters sowie weiterer E-Mails einverstanden.</li>
-                                    <li>• Während der Veranstaltung werden Foto- und Videoaufnahmen erstellt, die zu Marketingzwecken verwendet werden können. Mit der Teilnahme erklärst du dich damit einverstanden. Teilen erlaubt und gewünscht.</li>
-                                    <li>• Die Buchung ist verbindlich. Eine Stornierung oder Rückerstattung des Tickets ist nicht möglich.</li>
-                                </ul>
-                            </div>
-
-                            <div class="pt-2">
-                                <a href="https://www.purvara.de/veranstaltungsdetails/queensdinner-6-marz-2026-18-30-uhr-ettlingen-1" target="_blank" rel="noopener noreferrer"
-                                   class="inline-block px-8 py-4 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-semibold shadow-sm">
-                                    Tickets für den Brunch sichern →
-                                </a>
-                            </div>
+                            <p class="text-sm text-[#400099] font-normal">
+                                Du möchtest 2027 nicht alleine losgehen? Tipp: Schnapp dir direkt deine beste Freundin zum Jahresstart – auch ein ideales Weihnachtsgeschenk! 💛
+                            </p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <div class="max-w-5xl mx-auto px-5 hairline-rule"></div>
-
         <!-- ======================== 2. JOURNAL ======================== -->
-        <section id="journal" class="py-20 lg:py-28 bg-[#FFF8F0]">
-            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <section id="journal" class="py-20 lg:py-24 bg-white border-y border-[#400099]/10">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     <div class="lg:col-span-6 order-2 lg:order-1">
                         <span class="text-xs uppercase tracking-[0.22em] text-[#400099]/75 font-medium block mb-2">
                             Demnächst:
@@ -309,20 +258,19 @@
                         <p class="text-sm sm:text-base text-[#400099]/80 leading-relaxed mb-8 font-light">
                             Trage Dich in die Warteliste ein, um als Erste einen Blick ins Buch zu erhalten.
                         </p>
-
                         <a href="https://forms.gle/Hoo37bF6feAF1h7h9" target="_blank" rel="noopener noreferrer"
-                           class="inline-block px-8 py-4 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-semibold shadow-sm">
+                           class="inline-block px-8 py-4 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-semibold">
                             In die Warteliste eintragen →
                         </a>
                     </div>
 
                     <div class="lg:col-span-6 order-1 lg:order-2">
-                        <div class="rounded-2xl overflow-hidden bg-white p-3 border border-[#400099]/15 shadow-sm">
+                        <div class="rounded-2xl overflow-hidden bg-[#FFF8F0] p-3 border border-[#400099]/15">
                             <img
                                 src="purvara-journal.jpg"
-                                onerror="this.onerror=null; this.src='https://placehold.co/700x540/F5ECE1/400099?text=purvara-journal.jpg';"
+                                onerror="this.onerror=null; this.src='https://placehold.co/700x520/FFF8F0/400099?text=purvara-journal.jpg';"
                                 alt="Das haptische Journal für deinen Shift"
-                                class="w-full h-[360px] sm:h-[410px] object-cover rounded-xl"
+                                class="w-full h-[360px] object-cover rounded-xl"
                             >
                         </div>
                     </div>
@@ -331,29 +279,29 @@
         </section>
 
         <!-- ======================== 3. 12-WOCHEN-PROGRAMM ======================== -->
-        <section id="programm" class="py-20 lg:py-28 bg-white border-y border-[#400099]/10">
-            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <section id="programm" class="py-20 lg:py-24 bg-[#FFF8F0]">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     <div class="lg:col-span-6">
-                        <div class="rounded-2xl overflow-hidden bg-[#FFF8F0] p-3 border border-[#400099]/15 shadow-sm">
+                        <div class="rounded-2xl overflow-hidden bg-white p-3 border border-[#400099]/15">
                             <img
                                 src="purvara-12wochen-kurs.jpg"
-                                onerror="this.onerror=null; this.src='https://placehold.co/700x540/FFF8F0/400099?text=purvara-12wochen-kurs.jpg';"
-                                alt="PURVARA 12-Wochen-Programm"
-                                class="w-full h-[360px] sm:h-[410px] object-cover rounded-xl"
+                                onerror="this.onerror=null; this.src='https://placehold.co/700x520/FFFFFF/400099?text=purvara-12wochen-kurs.jpg';"
+                                alt="12-Wochen-Programm"
+                                class="w-full h-[360px] object-cover rounded-xl"
                             >
                         </div>
                     </div>
 
                     <div class="lg:col-span-6">
-                        <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-3">
-                            Begleitung &amp; Vertiefung
+                        <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-2">
+                            12-Wochen-Programm
                         </span>
                         <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099] mb-5 leading-tight">
-                            12-Wochen-Programm
+                            Begleitung in Ruhe &amp; Tiefe
                         </h2>
-                        <p class="text-sm sm:text-base text-[#400099]/80 leading-relaxed mb-6 font-light">
-                            Zwölf Wochen fokussierte Begleitung, um Muster zu erkennen, innerlich anzukommen und deine nächsten Schritte klar und selbstbestimmt zu gehen.
+                        <p class="text-sm sm:text-base text-[#400099]/80 leading-relaxed mb-7 font-light">
+                            Zwölf Wochen fokussierte Begleitung, um Muster zu erkennen, innerlich klarer zu werden und deinen Weg bewusst auszurichten.
                         </p>
                         <a href="#kontakt"
                            class="inline-block px-8 py-4 rounded-full border border-[#400099] text-[#400099] hover:bg-[#400099] hover:text-[#FFF8F0] transition-colors text-xs uppercase tracking-[0.18em] font-semibold">
@@ -365,63 +313,52 @@
         </section>
 
         <!-- ======================== 4. KONTAKT ======================== -->
-        <section id="kontakt" class="py-20 lg:py-24 bg-[#FFF8F0]">
-            <div class="max-w-4xl mx-auto px-5 sm:px-8">
-                <div class="bg-white rounded-3xl border border-[#400099]/15 p-8 sm:p-12 text-center shadow-sm">
-                    <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-3">
-                        Kontakt
-                    </span>
-                    <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.08em] text-[#400099] mb-4">
-                        Direkter Kontakt
-                    </h2>
-                    <p class="text-sm sm:text-base text-[#400099]/75 max-w-xl mx-auto mb-8 font-light">
-                        Du hast Fragen zum Neujahrsbrunch, zum Journal oder zum 12-Wochen-Programm? Schreib mir gerne direkt oder nutze das Formular im Impressum.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="mailto:info@purvara.de"
-                           class="px-7 py-3.5 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-medium">
-                            E-Mail an info@purvara.de
-                        </a>
-                        <a href="impressum.html"
-                           class="px-7 py-3.5 rounded-full border border-[#400099] text-[#400099] hover:bg-[#400099] hover:text-[#FFF8F0] transition-colors text-xs uppercase tracking-[0.18em] font-medium">
-                            Kontaktformular im Impressum
-                        </a>
-                    </div>
+        <section id="kontakt" class="py-20 lg:py-24 bg-white border-y border-[#400099]/10">
+            <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center">
+                <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-2">Kontakt</span>
+                <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099] mb-4">
+                    Persönlicher Kontakt
+                </h2>
+                <p class="text-sm sm:text-base text-[#400099]/75 max-w-xl mx-auto mb-8 font-light">
+                    Fragen zum Neujahrsbrunch, zum Journal oder zum 12-Wochen-Programm? Schreib mir direkt oder nutze das Kontaktformular im Impressum.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="mailto:info@purvara.de"
+                       class="px-7 py-3.5 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-medium">
+                        E-Mail an info@purvara.de
+                    </a>
+                    <a href="impressum.html"
+                       class="px-7 py-3.5 rounded-full border border-[#400099] text-[#400099] hover:bg-[#400099] hover:text-[#FFF8F0] transition-colors text-xs uppercase tracking-[0.18em] font-medium">
+                        Kontaktformular im Impressum
+                    </a>
                 </div>
             </div>
         </section>
 
         <!-- ======================== 5. ÜBER MICH ======================== -->
-        <section id="ueber-mich" class="py-20 lg:py-28 bg-white border-t border-[#400099]/10">
-            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <section id="ueber-mich" class="py-20 lg:py-24 bg-[#FFF8F0]">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     <div class="lg:col-span-5">
-                        <div class="rounded-2xl overflow-hidden bg-[#FFF8F0] p-3 border border-[#400099]/15 shadow-sm">
+                        <div class="rounded-2xl overflow-hidden bg-white p-3 border border-[#400099]/15">
                             <img
                                 src="purvara-kontakt.jpg"
-                                onerror="this.onerror=null; this.src='https://placehold.co/650x760/FFF8F0/400099?text=purvara-kontakt.jpg';"
-                                alt="Annika Pflug – Über mich bei PURVARA"
-                                class="w-full h-[420px] object-cover object-top rounded-xl"
+                                onerror="this.onerror=null; this.src='https://placehold.co/650x740/FFFFFF/400099?text=purvara-kontakt.jpg';"
+                                alt="Annika Pflug – Über mich"
+                                class="w-full h-[400px] object-cover object-top rounded-xl"
                             >
                         </div>
                     </div>
 
                     <div class="lg:col-span-7">
-                        <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-3">
-                            Über mich
-                        </span>
-                        <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099] mb-6 leading-tight">
+                        <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-2">Über mich</span>
+                        <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099] mb-5 leading-tight">
                             Annika Pflug
                         </h2>
-                        <div class="space-y-4 text-sm sm:text-base text-[#400099]/80 leading-relaxed font-light">
-                            <p>
-                                Mit PURVARA schaffe ich Räume für Ruhe, Reflexion und ehrliche Begegnung – durch das geschriebene Wort im Journal, persönliche Events wie den Neujahrsbrunch sowie begleitende Programme.
-                            </p>
-                            <p>
-                                Im Mittelpunkt steht ein klarer Weg aus Tiefe und Ausrichtung: erkennen, was wirklich zählt, wach werden für eigene Bedürfnisse und kraftvoll in die eigene Größe gehen.
-                            </p>
-                        </div>
-                        <p class="mt-7 font-editorial italic text-2xl text-[#400099]">
+                        <p class="text-sm sm:text-base text-[#400099]/80 leading-relaxed mb-4 font-light">
+                            Mit PURVARA schaffe ich Räume für Ruhe, Reflexion und ehrliche Begegnung – bei Events wie dem Neujahrsbrunch, mit dem haptischen Journal und im 12-Wochen-Programm.
+                        </p>
+                        <p class="font-editorial italic text-2xl text-[#400099]">
                             „Erkennen. Erwachen. Erheben.“
                         </p>
                     </div>
@@ -431,20 +368,12 @@
     </main>
 
     <!-- ======================== FOOTER ======================== -->
-    <footer class="bg-[#400099] text-[#FFF8F0]/85 pt-16 pb-10">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-[#FFF8F0]/15 text-sm">
+    <footer class="bg-[#400099] text-[#FFF8F0]/85 py-14">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-[#FFF8F0]/15 text-sm">
                 <div>
-                    <div class="flex items-center gap-3 mb-3">
-                        <img
-                            src="purvara-logo.png"
-                            onerror="this.style.display='none';"
-                            alt="PURVARA Logo"
-                            class="h-8 w-auto object-contain"
-                        >
-                        <span class="font-editorial text-2xl tracking-[0.22em] uppercase text-[#FFF8F0]">PURVARA</span>
-                    </div>
-                    <p class="text-[#FFF8F0]/75 leading-relaxed font-light">
+                    <div class="font-editorial text-2xl tracking-[0.22em] uppercase text-[#FFF8F0] mb-2">PURVARA</div>
+                    <p class="text-[#FFF8F0]/75 font-light leading-relaxed">
                         Annika Pflug<br>
                         Speyerer Straße 17<br>
                         76448 Durmersheim
@@ -452,20 +381,20 @@
                 </div>
 
                 <div>
-                    <div class="font-editorial text-lg uppercase tracking-[0.16em] text-[#FFF8F0] mb-3">Bereiche</div>
-                    <ul class="space-y-2 text-[#FFF8F0]/75 font-light">
-                        <li><a href="#events" class="hover:text-[#FFF8F0] transition-colors">Events (Neujahrsbrunch)</a></li>
-                        <li><a href="#journal" class="hover:text-[#FFF8F0] transition-colors">Journal</a></li>
-                        <li><a href="#programm" class="hover:text-[#FFF8F0] transition-colors">12-Wochen-Programm</a></li>
-                        <li><a href="#ueber-mich" class="hover:text-[#FFF8F0] transition-colors">Über mich</a></li>
+                    <div class="font-editorial text-lg uppercase tracking-[0.16em] text-[#FFF8F0] mb-2">Bereiche</div>
+                    <ul class="space-y-1.5 text-[#FFF8F0]/75 font-light">
+                        <li><a href="#events" class="hover:text-[#FFF8F0]">Events (Neujahrsbrunch)</a></li>
+                        <li><a href="#journal" class="hover:text-[#FFF8F0]">Journal</a></li>
+                        <li><a href="#programm" class="hover:text-[#FFF8F0]">12-Wochen-Programm</a></li>
+                        <li><a href="#ueber-mich" class="hover:text-[#FFF8F0]">Über mich</a></li>
                     </ul>
                 </div>
 
                 <div>
-                    <div class="font-editorial text-lg uppercase tracking-[0.16em] text-[#FFF8F0] mb-3">Kontakt &amp; Rechtliches</div>
-                    <ul class="space-y-2 text-[#FFF8F0]/75 font-light">
-                        <li><a href="mailto:info@purvara.de" class="hover:text-[#FFF8F0] transition-colors">info@purvara.de</a></li>
-                        <li><a href="https://instagram.com/purvara.klarheit" target="_blank" rel="noopener noreferrer" class="hover:text-[#FFF8F0] transition-colors">Instagram @purvara.klarheit</a></li>
+                    <div class="font-editorial text-lg uppercase tracking-[0.16em] text-[#FFF8F0] mb-2">Kontakt &amp; Rechtliches</div>
+                    <ul class="space-y-1.5 text-[#FFF8F0]/75 font-light">
+                        <li><a href="mailto:info@purvara.de" class="hover:text-[#FFF8F0]">info@purvara.de</a></li>
+                        <li><a href="https://instagram.com/purvara.klarheit" target="_blank" rel="noopener noreferrer" class="hover:text-[#FFF8F0]">Instagram @purvara.klarheit</a></li>
                         <li class="pt-1 flex gap-4">
                             <a href="impressum.html" class="underline hover:text-[#FFF8F0]">Impressum</a>
                             <a href="datenschutz.html" class="underline hover:text-[#FFF8F0]">Datenschutz</a>
@@ -474,7 +403,7 @@
                 </div>
             </div>
 
-            <div class="pt-8 text-center text-xs text-[#FFF8F0]/60 tracking-wide">
+            <div class="pt-7 text-center text-xs text-[#FFF8F0]/60">
                 © <span id="year">2026</span> PURVARA – Annika Pflug. Alle Rechte vorbehalten.
             </div>
         </div>
