@@ -92,4 +92,381 @@
                     <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 7h16M4 12h16M4 17h16"></path>
                     </svg>
-                    <svg id="icon-close" class="hidden w-6 h
+                    <svg id="icon-close" class="hidden w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menü -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-[#FFF8F0] border-b border-[#400099]/10 px-6 py-6 space-y-3.5 text-center">
+            <a href="#events" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 font-semibold text-[#400099]">Events</a>
+            <a href="#journal" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">Journal</a>
+            <a href="#programm" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">12-Wochen-Programm</a>
+            <a href="#kontakt" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">Kontakt</a>
+            <a href="#ueber-mich" class="mobile-item block text-xs uppercase tracking-[0.2em] py-1.5 text-[#400099]">Über mich</a>
+            <div class="pt-2">
+                <a href="#events"
+                   class="mobile-item inline-block w-full py-3 px-6 rounded-full bg-[#400099] text-[#FFF8F0] text-xs uppercase tracking-[0.18em] font-semibold">
+                    Tickets sichern
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ======================== HERO MIT purvara-main.jpg ======================== -->
+        <section class="relative overflow-hidden bg-[#400099] text-[#FFF8F0] pt-14 pb-20 lg:pt-20 lg:pb-28">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+                    <!-- Linke Spalte -->
+                    <div class="lg:col-span-7 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-3 mb-6">
+                            <span class="hidden sm:inline-block w-10 h-px bg-[#FFF8F0]/50"></span>
+                            <span class="text-[11px] uppercase tracking-[0.25em] text-[#FFF8F0]/85">
+                                PURVARA · Erkennen. Erwachen. Erheben.
+                            </span>
+                        </div>
+
+                        <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[4.2rem] font-semibold uppercase tracking-[0.06em] leading-[1.06] text-[#FFF8F0] mb-6">
+                            Räume für Klarheit, Begegnung &amp; Tiefe
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-[#FFF8F0]/85 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light mb-9">
+                            Kommende <strong class="font-medium text-[#FFF8F0]">Events</strong> (inklusive Brunch), das haptische <strong class="font-medium text-[#FFF8F0]">12-Wochen-Begleitjournal</strong> und das <strong class="font-medium text-[#FFF8F0]">12-Wochen-Programm</strong> – für deinen bewussten Shift.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                            <a href="#events"
+                               class="px-8 py-4 rounded-full bg-[#FFF8F0] text-[#400099] hover:bg-[#F5ECE1] transition-all text-xs uppercase tracking-[0.18em] font-semibold shadow-lg text-center">
+                                Tickets sichern
+                            </a>
+                            <a href="#journal"
+                               class="px-8 py-4 rounded-full border border-[#FFF8F0]/45 text-[#FFF8F0] hover:bg-[#FFF8F0]/10 transition-all text-xs uppercase tracking-[0.18em] text-center">
+                                Zum Journal
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Rechte Spalte: purvara-main.jpg -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-2xl overflow-hidden bg-[#2c006b] border border-[#FFF8F0]/20 shadow-2xl">
+                            <img
+                                src="purvara-main.jpg"
+                                onerror="this.onerror=null; this.src='https://placehold.co/700x860/2c006b/FFF8F0?text=purvara-main.jpg';"
+                                alt="Annika Pflug – PURVARA"
+                                class="w-full h-[440px] sm:h-[490px] object-cover object-top"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== 1. EVENTS (BRUNCH & DINNER) ======================== -->
+        <section id="events" class="py-20 lg:py-28 bg-[#FFF8F0]">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+                    <div>
+                        <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-3">
+                            Events &amp; Begegnungen
+                        </span>
+                        <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099]">
+                            Events
+                        </h2>
+                    </div>
+                    <p class="text-sm sm:text-base text-[#400099]/80 max-w-md font-light">
+                        Persönliche Zusammenkünfte in besonderem Rahmen – inklusive kommendem Brunch und ausgewählten Abendformaten.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+                    <!-- Event-Karte 1: Brunch (im Fokus unter Events) -->
+                    <article class="bg-white rounded-3xl border border-[#400099]/20 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="h-64 overflow-hidden bg-[#F5ECE1] relative">
+                                <img
+                                    src="purvara-dinner.jpg"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/720x460/F5ECE1/400099?text=PURVARA+Brunch';"
+                                    alt="PURVARA Brunch"
+                                    class="w-full h-full object-cover"
+                                >
+                                <span class="absolute top-4 left-4 bg-[#400099] text-[#FFF8F0] text-[10px] uppercase tracking-[0.2em] px-3.5 py-1.5 rounded-full font-semibold">
+                                    Brunch · Tickets
+                                </span>
+                            </div>
+                            <div class="p-7 sm:p-9">
+                                <h3 class="font-editorial text-2xl sm:text-3xl uppercase tracking-[0.08em] text-[#400099] mb-3">
+                                    PURVARA Brunch
+                                </h3>
+                                <p class="text-sm sm:text-base text-[#400099]/80 leading-relaxed mb-5 font-light">
+                                    Ein entspannter, inspirierender Vormittag mit gutem Essen, ehrlichem Austausch und Raum für frische Impulse. Hier kommt dein kommender Brunch-Termin hinein.
+                                </p>
+                                <div class="text-xs text-[#400099]/75 space-y-1 border-t border-[#400099]/10 pt-4">
+                                    <div>• <strong>Format:</strong> Brunch &amp; Austausch in persönlichem Kreis</div>
+                                    <div>• <strong>Tickets:</strong> Direkt anfragen oder buchen</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-7 pb-8 sm:px-9">
+                            <a href="#kontakt"
+                               class="block w-full text-center py-3.5 px-6 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-semibold">
+                                Tickets für den Brunch sichern →
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Event-Karte 2: Dinner / Abendformat -->
+                    <article class="bg-white rounded-3xl border border-[#400099]/15 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="h-64 overflow-hidden bg-[#F5ECE1] relative">
+                                <img
+                                    src="purvara-dinner.jpg"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/720x460/F5ECE1/400099?text=PURVARA+Event';"
+                                    alt="PURVARA Event"
+                                    class="w-full h-full object-cover object-center"
+                                >
+                                <span class="absolute top-4 left-4 bg-[#FFF8F0] text-[#400099] border border-[#400099]/20 text-[10px] uppercase tracking-[0.2em] px-3.5 py-1.5 rounded-full font-semibold">
+                                    Abend-Event
+                                </span>
+                            </div>
+                            <div class="p-7 sm:p-9">
+                                <h3 class="font-editorial text-2xl sm:text-3xl uppercase tracking-[0.08em] text-[#400099] mb-3">
+                                    Besondere Abende &amp; Begegnungen
+                                </h3>
+                                <p class="text-sm sm:text-base text-[#400099]/80 leading-relaxed mb-5 font-light">
+                                    Stilvolle Runden für Gespräche mit Tiefe, Genuss und Verbindung – jenseits von Hektik und Oberflächlichkeit.
+                                </p>
+                                <div class="text-xs text-[#400099]/75 space-y-1 border-t border-[#400099]/10 pt-4">
+                                    <div>• <strong>Rahmen:</strong> Kuratierte Runden mit begrenzten Plätzen</div>
+                                    <div>• <strong>Anfrage:</strong> Direkt per Kontakt möglich</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-7 pb-8 sm:px-9">
+                            <a href="#kontakt"
+                               class="block w-full text-center py-3.5 px-6 rounded-full border border-[#400099] text-[#400099] hover:bg-[#400099] hover:text-[#FFF8F0] transition-colors text-xs uppercase tracking-[0.18em] font-semibold">
+                                Event-Details anfragen →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <div class="max-w-5xl mx-auto px-5 hairline-rule"></div>
+
+        <!-- ======================== 2. JOURNAL ======================== -->
+        <section id="journal" class="py-20 lg:py-28 bg-[#FFF8F0]">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+                    <div class="lg:col-span-6 order-2 lg:order-1">
+                        <span class="text-xs uppercase tracking-[0.22em] text-[#400099]/75 font-medium block mb-2">
+                            Demnächst:
+                        </span>
+                        <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099] mb-5 leading-tight">
+                            Das haptische Journal für deinen Shift.
+                        </h2>
+                        <p class="font-editorial italic text-xl sm:text-2xl text-[#400099] leading-snug mb-5">
+                            Dein 12-Wochen-Begleitjournal für Transformation in 3 Schritten.<br>
+                            Erkennen. Erwachen. Erheben.
+                        </p>
+                        <p class="text-sm sm:text-base text-[#400099]/80 leading-relaxed mb-8 font-light">
+                            Trage Dich in die Warteliste ein, um als Erste einen Blick ins Buch zu erhalten.
+                        </p>
+
+                        <a href="https://forms.gle/Hoo37bF6feAF1h7h9" target="_blank" rel="noopener noreferrer"
+                           class="inline-block px-8 py-4 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-semibold shadow-sm">
+                            In die Warteliste eintragen →
+                        </a>
+                    </div>
+
+                    <div class="lg:col-span-6 order-1 lg:order-2">
+                        <div class="rounded-2xl overflow-hidden bg-white p-3 border border-[#400099]/15 shadow-sm">
+                            <img
+                                src="purvara-journal.jpg"
+                                onerror="this.onerror=null; this.src='https://placehold.co/700x540/F5ECE1/400099?text=purvara-journal.jpg';"
+                                alt="Das haptische Journal für deinen Shift"
+                                class="w-full h-[360px] sm:h-[410px] object-cover rounded-xl"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== 3. 12-WOCHEN-PROGRAMM ======================== -->
+        <section id="programm" class="py-20 lg:py-28 bg-white border-y border-[#400099]/10">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+                    <div class="lg:col-span-6">
+                        <div class="rounded-2xl overflow-hidden bg-[#FFF8F0] p-3 border border-[#400099]/15 shadow-sm">
+                            <img
+                                src="purvara-12wochen-kurs.jpg"
+                                onerror="this.onerror=null; this.src='https://placehold.co/700x540/FFF8F0/400099?text=purvara-12wochen-kurs.jpg';"
+                                alt="PURVARA 12-Wochen-Programm"
+                                class="w-full h-[360px] sm:h-[410px] object-cover rounded-xl"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6">
+                        <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-3">
+                            Begleitung &amp; Vertiefung
+                        </span>
+                        <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099] mb-5 leading-tight">
+                            12-Wochen-Programm
+                        </h2>
+                        <p class="text-sm sm:text-base text-[#400099]/80 leading-relaxed mb-6 font-light">
+                            Zwölf Wochen fokussierte Begleitung, um Muster zu erkennen, innerlich anzukommen und deine nächsten Schritte klar und selbstbestimmt zu gehen.
+                        </p>
+                        <a href="#kontakt"
+                           class="inline-block px-8 py-4 rounded-full border border-[#400099] text-[#400099] hover:bg-[#400099] hover:text-[#FFF8F0] transition-colors text-xs uppercase tracking-[0.18em] font-semibold">
+                            Programm anfragen →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== 4. KONTAKT ======================== -->
+        <section id="kontakt" class="py-20 lg:py-24 bg-[#FFF8F0]">
+            <div class="max-w-4xl mx-auto px-5 sm:px-8">
+                <div class="bg-white rounded-3xl border border-[#400099]/15 p-8 sm:p-12 text-center shadow-sm">
+                    <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-3">
+                        Kontakt
+                    </span>
+                    <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.08em] text-[#400099] mb-4">
+                        Direkter Kontakt
+                    </h2>
+                    <p class="text-sm sm:text-base text-[#400099]/75 max-w-xl mx-auto mb-8 font-light">
+                        Du möchtest Tickets für ein Event anfragen, hast Fragen zum Journal oder zum 12-Wochen-Programm? Schreib mir gerne direkt.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="mailto:info@purvara.de"
+                           class="px-7 py-3.5 rounded-full bg-[#400099] text-[#FFF8F0] hover:bg-[#2c006b] transition-colors text-xs uppercase tracking-[0.18em] font-medium">
+                            E-Mail an info@purvara.de
+                        </a>
+                        <a href="impressum.html"
+                           class="px-7 py-3.5 rounded-full border border-[#400099] text-[#400099] hover:bg-[#400099] hover:text-[#FFF8F0] transition-colors text-xs uppercase tracking-[0.18em] font-medium">
+                            Kontaktformular im Impressum
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== 5. ÜBER MICH ======================== -->
+        <section id="ueber-mich" class="py-20 lg:py-28 bg-white border-t border-[#400099]/10">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+                    <div class="lg:col-span-5">
+                        <div class="rounded-2xl overflow-hidden bg-[#FFF8F0] p-3 border border-[#400099]/15 shadow-sm">
+                            <img
+                                src="purvara-kontakt.jpg"
+                                onerror="this.onerror=null; this.src='https://placehold.co/650x760/FFF8F0/400099?text=purvara-kontakt.jpg';"
+                                alt="Annika Pflug – Über mich bei PURVARA"
+                                class="w-full h-[420px] object-cover object-top rounded-xl"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <span class="text-[11px] uppercase tracking-[0.25em] text-[#400099]/65 block mb-3">
+                            Über mich
+                        </span>
+                        <h2 class="font-editorial text-3xl sm:text-5xl uppercase tracking-[0.06em] text-[#400099] mb-6 leading-tight">
+                            Annika Pflug
+                        </h2>
+                        <div class="space-y-4 text-sm sm:text-base text-[#400099]/80 leading-relaxed font-light">
+                            <p>
+                                Mit PURVARA schaffe ich Räume für Ruhe, Reflexion und ehrliche Begegnung – durch das geschriebene Wort im Journal, persönliche Events wie Brunch und Dinner sowie begleitende Programme.
+                            </p>
+                            <p>
+                                Im Mittelpunkt steht ein klarer Weg aus Tiefe und Ausrichtung: erkennen, was wirklich zählt, wach werden für eigene Bedürfnisse und kraftvoll in die eigene Größe gehen.
+                            </p>
+                        </div>
+                        <p class="mt-7 font-editorial italic text-2xl text-[#400099]">
+                            „Erkennen. Erwachen. Erheben.“
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="bg-[#400099] text-[#FFF8F0]/85 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-[#FFF8F0]/15 text-sm">
+                <div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <img
+                            src="purvara-logo.png"
+                            onerror="this.style.display='none';"
+                            alt="PURVARA Logo"
+                            class="h-8 w-auto object-contain"
+                        >
+                        <span class="font-editorial text-2xl tracking-[0.22em] uppercase text-[#FFF8F0]">PURVARA</span>
+                    </div>
+                    <p class="text-[#FFF8F0]/75 leading-relaxed font-light">
+                        Annika Pflug<br>
+                        Speyerer Straße 17<br>
+                        76448 Durmersheim
+                    </p>
+                </div>
+
+                <div>
+                    <div class="font-editorial text-lg uppercase tracking-[0.16em] text-[#FFF8F0] mb-3">Bereiche</div>
+                    <ul class="space-y-2 text-[#FFF8F0]/75 font-light">
+                        <li><a href="#events" class="hover:text-[#FFF8F0] transition-colors">Events (Brunch)</a></li>
+                        <li><a href="#journal" class="hover:text-[#FFF8F0] transition-colors">Journal</a></li>
+                        <li><a href="#programm" class="hover:text-[#FFF8F0] transition-colors">12-Wochen-Programm</a></li>
+                        <li><a href="#ueber-mich" class="hover:text-[#FFF8F0] transition-colors">Über mich</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="font-editorial text-lg uppercase tracking-[0.16em] text-[#FFF8F0] mb-3">Kontakt &amp; Rechtliches</div>
+                    <ul class="space-y-2 text-[#FFF8F0]/75 font-light">
+                        <li><a href="mailto:info@purvara.de" class="hover:text-[#FFF8F0] transition-colors">info@purvara.de</a></li>
+                        <li><a href="https://instagram.com/purvara.klarheit" target="_blank" rel="noopener noreferrer" class="hover:text-[#FFF8F0] transition-colors">Instagram @purvara.klarheit</a></li>
+                        <li class="pt-1 flex gap-4">
+                            <a href="impressum.html" class="underline hover:text-[#FFF8F0]">Impressum</a>
+                            <a href="datenschutz.html" class="underline hover:text-[#FFF8F0]">Datenschutz</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-[#FFF8F0]/60 tracking-wide">
+                © <span id="year">2026</span> PURVARA – Annika Pflug. Alle Rechte vorbehalten.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const toggleBtn = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        toggleBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-item').forEach(item => {
+            item.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
